@@ -61,7 +61,7 @@ done < "$scratch/layout"
 (("${#selected_outputs[@]}" > 0))
 "$cli" translate-batch \
     --package-prefix io.github.kotlinmania.cffi \
-    --source-root "$source_root"
+    --source-root "$source_root" \
     --external-root "pycparser:io.github.kotlinmania.pycparser=$root/../kmpy-pycparser/tmp/pycparser-3.12/pycparser" \
     --output-root "$scratch" \
     --provenance-prefix "$provenance_prefix" \
